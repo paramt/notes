@@ -20,7 +20,7 @@ Years before the novel, Samuel Butler wrote an essay titled "Darwin among the Ma
 # Academia
 
 ## Alan Turing (1951)
-> It seems probable that once the machine thinking method had started, it would not take long to outstrip our feeble powers. There would be no question of the machines dying, and they would be able to converse with each other to sharpen their wits. **At some stage therefore we should have to expect the machines to take control**, in the way that is mentioned in Samuel Butler's 'Erewhon'.
+> It seems probable that once the machine thinking method had started, it would not take long to outstrip our feeble powers. There would be no question of the machines dying, and they would be able to converse with each other to sharpen their wits. At some stage therefore we should have to expect the machines to take control, in the way that is mentioned in Samuel Butler's 'Erewhon'.
 
 ## Norbert Wiener (1960)
 "Father of cybernetics" (precursor to RL) who described the modern alignment problem 
@@ -30,7 +30,7 @@ Years before the novel, Samuel Butler wrote an essay titled "Darwin among the Ma
 ## I. J. Good (1965)
 Mathematician working on the Enigma machine alongside Turing, who also formalized the notion of Recursive Self Improvement: 
 
-> Let an ultraintelligent machine be defined as a machine that can far surpass all the intellectual activities of any man however clever. Since the design of machines is one of these intellectual activities, an ultraintelligent machine could design even better machines; there would then unquestionably be an 'intelligence explosion,' and the intelligence of man would be left far behind. Thus the first ultraintelligent machine is the last invention that man need ever make, **provided that the machine is docile enough to tell us how to keep it under control.**
+> Let an ultraintelligent machine be defined as a machine that can far surpass all the intellectual activities of any man however clever. Since the design of machines is one of these intellectual activities, an ultraintelligent machine could design even better machines; there would then unquestionably be an 'intelligence explosion,' and the intelligence of man would be left far behind. Thus the first ultraintelligent machine is the last invention that man need ever make, provided that the machine is docile enough to tell us how to keep it under control.
 
 ## Vernor Vinge (1983)
 Mathematician who popularized the modern definition of "Singularity": we can no longer accurately model or predict the world beyond the point when we build superintelligent minds, similar to how we can't see past a black hole's event horizon.
