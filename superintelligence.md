@@ -18,7 +18,6 @@ The "Butlerian" in "Butlerian Jihad" refers to Samuel Butler, who published the 
 Years before the novel, Samuel Butler wrote an essay titled "Darwin among the Machines" (1863) which predicts (maybe satirically?) the evolution of machines ultimately reaching a singularity and surpassing humans in intelligence and power. This was 4 years after Darwin's original theory of evolution. 
 
 # Academia
-
 ## Alan Turing (1951)
 > It seems probable that once the machine thinking method had started, it would not take long to outstrip our feeble powers. There would be no question of the machines dying, and they would be able to converse with each other to sharpen their wits. At some stage therefore we should have to expect the machines to take control, in the way that is mentioned in Samuel Butler's 'Erewhon'.
 
@@ -35,7 +34,7 @@ Mathematician working on the Enigma machine alongside Turing, who also formalize
 ## Vernor Vinge (1983)
 Mathematician who popularized the modern definition of "Singularity": we can no longer accurately model or predict the world beyond the point when we build superintelligent minds, similar to how we can't see past a black hole's event horizon.
 
-[Eliezer Yudkowsky explains](https://www.youtube.com/watch?v=TuXl-iidnFY&t=76s) it as a chimpanzee trying to predict how the world would look like in the future (compared to an ancient Greek trying to predict the future; no matter how difficult it is, it's not impossible to predict technological advancements like space travel, etc, but to a chimpanzee it's inconceivable)
+[Eliezer Yudkowsky explains](https://www.youtube.com/watch?v=TuXl-iidnFY&t=238s) it as a chimpanzee trying to predict how the world would look like in the future (compared to an ancient Greek trying to predict the future; no matter how difficult it is, it's not impossible to predict technological advancements like space travel, etc, but to a chimpanzee it's inconceivable)
 
 ## Modern institutions
 - Yud's MIRI (Machine Intelligence Research Institute) has been vocal on AI safety risks since the early 2000s
